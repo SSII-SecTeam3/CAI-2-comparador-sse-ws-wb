@@ -1,0 +1,17 @@
+WEBSOCKET
+
+curl -X POST "http://localhost:8080/trigger-websocket?msg=ACCIDENTE_KM_120"
+
+
+WEBHOOK
+
+curl -X POST "http://localhost:8080/trigger-webhook?msg=ACCIDENTE_KM_120"
+
+
+SEE
+
+curl -X POST "http://localhost:8080/trigger-sse?msg=ALERTA_1"
+
+curl -X POST "http://localhost:8080/trigger-sse?msg=ENTRANDO_EN_TUNEL"
+
+curl -X POST "http://localhost:8080/trigger-sse?msg=ALERTA_2_PERDIDA"
